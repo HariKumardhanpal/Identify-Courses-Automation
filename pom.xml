@@ -72,12 +72,12 @@
         </dependency>
 
         <!-- Source: https://mvnrepository.com/artifact/org.testng/testng -->
-        <dependency>
-            <groupId>org.testng</groupId>
-            <artifactId>testng</artifactId>
-            <version>7.12.0</version>
-            <scope>test</scope>
-        </dependency>
+<!--        <dependency>-->
+<!--            <groupId>org.testng</groupId>-->
+<!--            <artifactId>testng</artifactId>-->
+<!--            <version>7.12.0</version>-->
+<!--            <scope>test</scope>-->
+<!--        </dependency>-->
 
         <!-- Source: https://mvnrepository.com/artifact/com.aventstack/extentreports -->
         <dependency>
@@ -86,12 +86,12 @@
             <version>5.1.2</version>
             <scope>compile</scope>
         </dependency>
-        <dependency>
-            <groupId>com.automationAPI</groupId>
-            <artifactId>Final_Project_Identify_Courses</artifactId>
-            <version>1.0-SNAPSHOT</version>
-            <scope>test</scope>
-        </dependency>
+<!--        <dependency>-->
+<!--            <groupId>com.automationAPI</groupId>-->
+<!--            <artifactId>Final_Project_Identify_Courses</artifactId>-->
+<!--            <version>1.0-SNAPSHOT</version>-->
+<!--            <scope>test</scope>-->
+<!--        </dependency>-->
     </dependencies>
 
 </project>
